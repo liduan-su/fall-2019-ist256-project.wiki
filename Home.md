@@ -4,7 +4,7 @@ content TBD
 
 # API We used
 Currently, we had applied API from twitter and Facebook/Instagram. I had a Weibo API key available to use for my own website
-# Social Media
+- Social Media
 * Twitter
 * Facebook
 * Weibo
