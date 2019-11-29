@@ -3,7 +3,7 @@ Welcome to the fall-2019-ist256-project wiki!
 content TBD
 
 # API We used
-* TBD
+* Currently we had applied API from twitter and Facebook/Instagram. I had a Weibo API key available to use for my own website
 
 # How to use
 1. TBD
